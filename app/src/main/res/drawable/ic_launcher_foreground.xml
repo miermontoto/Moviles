@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Gamepad Body (Gris Claro) -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M 28 45 C 28 35, 38 30, 54 30 C 70 30, 80 35, 80 45 C 83 60, 83 75, 73 75 C 63 75, 58 65, 54 65 C 50 65, 45 75, 35 75 C 25 75, 25 60, 28 45 Z" />
+        
+    <!-- D-Pad (Cyan Neon #00E5FF) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M 37 38 H 41 V 42 H 45 V 46 H 41 V 50 H 37 V 46 H 33 V 42 H 37 Z" />
+
+    <!-- Action Buttons (Purple Neon #B000FF) -->
+    <path android:fillColor="#B000FF" android:pathData="M 69 35.5 a 2.5,2.5 0 1,0 0,5 a 2.5,2.5 0 1,0 0,-5" />
+    <path android:fillColor="#B000FF" android:pathData="M 74 40.5 a 2.5,2.5 0 1,0 0,5 a 2.5,2.5 0 1,0 0,-5" />
+    <path android:fillColor="#B000FF" android:pathData="M 69 45.5 a 2.5,2.5 0 1,0 0,5 a 2.5,2.5 0 1,0 0,-5" />
+    <path android:fillColor="#B000FF" android:pathData="M 64 40.5 a 2.5,2.5 0 1,0 0,5 a 2.5,2.5 0 1,0 0,-5" />
+
+    <!-- Center Options Buttons (Cyan Neon y Púrpura Neon) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M 50 40 h 3 v 6 h -3 z" />
+    <path
+        android:fillColor="#B000FF"
+        android:pathData="M 55 40 h 3 v 6 h -3 z" />
+
+    <!-- Thumbsticks (Gris sombra) -->
+    <path android:fillColor="#E0E0E0" android:pathData="M 44 54 a 6,6 0 1,0 0,12 a 6,6 0 1,0 0,-12" />
+    <path android:fillColor="#CCCCCC" android:pathData="M 44 56 a 4,4 0 1,0 0,8 a 4,4 0 1,0 0,-8" />
+    
+    <path android:fillColor="#E0E0E0" android:pathData="M 64 54 a 6,6 0 1,0 0,12 a 6,6 0 1,0 0,-12" />
+    <path android:fillColor="#CCCCCC" android:pathData="M 64 56 a 4,4 0 1,0 0,8 a 4,4 0 1,0 0,-8" />
+</vector>

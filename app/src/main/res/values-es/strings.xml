@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">Biblioteca FreeToPlay</string>
+
+    
+    <string name="title_catalog">Catálogo</string>
+    <string name="title_wishlist">Lista de deseos</string>
+    <string name="title_details">Detalles</string>
+    <string name="title_settings">Ajustes</string>
+
+    
+    <string name="search_hint">Buscar juegos...</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_pc">PC</string>
+    <string name="filter_browser">Navegador Web</string>
+    <string name="error_prefix">Error: %s</string>
+    <string name="empty_catalog">No se encontraron juegos.</string>
+
+    
+    <string name="empty_wishlist">No tienes juegos en tu lista de deseos.</string>
+
+    
+    <string name="detail_requirements">Requisitos mínimos</string>
+    <string name="detail_screenshots">Imágenes</string>
+    <string name="detail_website">Página Oficial</string>
+    
+    <string name="os_prefix">OS: </string>
+    <string name="processor_prefix">Procesador: </string>
+    <string name="memory_prefix">Memoria: </string>
+    <string name="graphics_prefix">Gráficos: </string>
+    <string name="storage_prefix">Almacenamiento: </string>
+
+    
+    <string name="action_share">Compartir</string>
+    <string name="settings_header">Configuración</string>
+    <string name="settings_sync">Sincronización</string>
+    <string name="settings_force_sync">Forzar Actualización del Catálogo</string>
+    <string name="settings_force_sync_desc">Borra la caché. El catálogo se descargará en el próximo inicio.</string>
+    <string name="settings_btn_clear">Borrar</string>
+    <string name="settings_appearance">Apariencia</string>
+    <string name="settings_theme">Tema Claro / Oscuro</string>
+    <string name="settings_notifications">Notificaciones</string>
+    <string name="settings_notif_new">Nuevos juegos</string>
+    <string name="settings_notif_new_desc">Recibir alertas sobre nuevos juegos en el catálogo.</string>
+    <string name="settings_localization">Localización</string>
+    <string name="settings_lang">Idioma de la Aplicación</string>
+    <string name="settings_lang_system">Basado en el sistema</string>
+    <string name="settings_about">Acerca de</string>
+    <string name="settings_version">Versión</string>
+    <string name="settings_developer">Desarrollador</string>
+    <string name="notif_channel_name">Sistema</string>
+    <string name="notif_channel_desc">Notificaciones generales de la app</string>
+    <string name="notif_welcome_title">¡Bienvenido a Free-To-Play!</string>
+    <string name="notif_welcome_text">Descubre y guarda tus juegos favoritos. ¡Empieza a explorar!</string>
+    <string name="notif_welcome_big_text">Descubre y guarda tus juegos favoritos. ¡Empieza a explorar el catálogo de juegos gratuitos!</string>
+    <string name="language_dialog_title">Idioma de la Aplicación</string>
+    <string name="language_dialog_message">El idioma de la aplicación se adapta automáticamente al idioma configurado en tu dispositivo.\n\n• Español → Se activa automáticamente en sistemas con idioma español.\n• English → Se activa en todos los demás sistemas.\n\nCambia el idioma desde Ajustes del sistema → Idioma.</string>
+    <string name="language_dialog_button">ENTENDIDO</string>
+    <string name="toast_cache_cleared">Caché borrada. Sincronizando en segundo plano...</string>
+    <string name="app_version_default">1.0</string>
+    <string name="detail_developer">Desarrollador</string>
+    <string name="detail_publisher">Editor</string>
+    <string name="detail_release_date">Lanzamiento</string>
+    <string-array name="genre_filter_options">
+        <item>@string/filter_all</item>
+        <item>Shooter</item>
+        <item>Rol (RPG)</item>
+        <item>MMORPG</item>
+        <item>Battle Royale</item>
+        <item>Estrategia</item>
+        <item>Acción RPG</item>
+        <item>Lucha</item>
+        <item>MOBA</item>
+        <item>Juego de Cartas</item>
+        <item>Social</item>
+        <item>Deportes</item>
+        <item>Carreras</item>
+        <item>Fantasía</item>
+    </string-array>
+</resources>

@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">FreeToPlay Library</string>
+
+    
+    <string name="title_catalog">Catalog</string>
+    <string name="title_wishlist">Wishlist</string>
+    <string name="title_details">Details</string>
+    <string name="title_settings">Settings</string>
+
+    
+    <string name="search_hint">Search games...</string>
+    <string name="filter_all">All</string>
+    <string name="filter_pc">PC</string>
+    <string name="filter_browser">Web Browser</string>
+    <string name="error_prefix">Error: %s</string>
+    <string name="empty_catalog">No games found.</string>
+
+    
+    <string name="empty_wishlist">No games in your wishlist.</string>
+
+    
+    <string name="detail_requirements">Minimum Requirements</string>
+    <string name="detail_screenshots">Screenshots</string>
+    <string name="detail_website">Official Website</string>
+    
+    <string name="os_prefix">OS: </string>
+    <string name="processor_prefix">Processor: </string>
+    <string name="memory_prefix">Memory: </string>
+    <string name="graphics_prefix">Graphics: </string>
+    <string name="storage_prefix">Storage: </string>
+
+    
+    <string name="action_share">Share</string>
+    <string name="settings_header">Configuration</string>
+    <string name="settings_sync">Synchronization</string>
+    <string name="settings_force_sync">Force Catalog Update</string>
+    <string name="settings_force_sync_desc">Clears the cache. The catalog will be downloaded on the next startup.</string>
+    <string name="settings_btn_clear">Clear</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Light / Dark Theme</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_notif_new">New games</string>
+    <string name="settings_notif_new_desc">Receive alerts about new games in the catalog.</string>
+    <string name="settings_localization">Localization</string>
+    <string name="settings_lang">Application Language</string>
+    <string name="settings_lang_system">System default</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_developer">Developer</string>
+    <string name="notif_channel_name">System</string>
+    <string name="notif_channel_desc">General app notifications</string>
+    <string name="notif_welcome_title">Welcome to Free-To-Play!</string>
+    <string name="notif_welcome_text">Discover and save your favorite games. Start exploring!</string>
+    <string name="notif_welcome_big_text">Discover and save your favorite games. Start exploring the free games catalog!</string>
+    <string name="language_dialog_title">Application Language</string>
+    <string name="language_dialog_message">The application language automatically adapts to your device\'s language settings.\n\n• Spanish → Activates automatically on systems set to Spanish.\n• English → Activates on all other systems.\n\nChange the language from System Settings → Language.</string>
+    <string name="language_dialog_button">GOT IT</string>
+    <string name="toast_cache_cleared">Cache cleared. Syncing in background...</string>
+    <string name="app_version_default">1.0</string>
+    <string name="detail_developer">Developer</string>
+    <string name="detail_publisher">Publisher</string>
+    <string name="detail_release_date">Release Date</string>
+    <string-array name="genre_filter_options">
+        <item>@string/filter_all</item>
+        <item>Shooter</item>
+        <item>RPG</item>
+        <item>MMORPG</item>
+        <item>Battle Royale</item>
+        <item>Strategy</item>
+        <item>Action RPG</item>
+        <item>Fighting</item>
+        <item>MOBA</item>
+        <item>Card Game</item>
+        <item>Social</item>
+        <item>Sports</item>
+        <item>Racing</item>
+        <item>Fantasy</item>
+    </string-array>
+</resources>
